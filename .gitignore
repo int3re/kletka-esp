@@ -1,0 +1,14 @@
+# сборка и всё, что программы пишут рядом с собой (настройки, журналы, профили)
+/build/
+buildesp_log.txt
+*.log
+
+# frida-core devkit (~300 МБ) скачивается отдельно — см. docs/install.md
+/third_party/frida/
+
+# старая текстовая заметка — её заменили README.md и docs/
+/README.txt
+
+# IDE и локальные инструменты
+/.vs/
+/.vscode/
